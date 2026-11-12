@@ -17,6 +17,11 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/resourcemanager_waipio_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_taro/resourcemanager_waipio_mtp.xml \
     $(LOCAL_PATH)/audio/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml
 
+# Display: DisplayDeviceConfig is looked up by the panel's display ID, which is
+# ...257 (port 129) on 5.10 and ...258 (port 130, the stock name) on 6.6
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/zeus/proprietary/vendor/etc/displayconfig/display_id_4630947134992368257.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630947134992368258.xml
+
 # Overlay
 PRODUCT_PACKAGES += \
     ApertureResZeus \
