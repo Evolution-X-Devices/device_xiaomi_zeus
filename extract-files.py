@@ -54,6 +54,10 @@ blob_fixups: blob_fixups_user_type = {
             b'_ZN4CamX16ImageFormatUtils9GetFormatERNS_17GrallocPropertiesERNS_6FormatE',
             b'_ZN4CamX16ImageFormatUtils9GetXiaomiERNS_17GrallocPropertiesERNS_6FormatE',
         ),
+    # Up to 60x digital zoom (the CamX limits behind TonyC's 60x module)
+    'vendor/etc/camera/camxoverridesettings.txt': blob_fixup()
+        .regex_replace(r'(?m)^maxDigitalZoom=.*$', 'maxDigitalZoom=60.0')
+        .regex_replace(r'(?m)^extendedMaxZoomRatio=.*$', 'extendedMaxZoomRatio=60.0'),
     (
         'vendor/etc/camera/zeus_enhance_motiontuning.xml',
         'vendor/etc/camera/zeus_motiontuning.xml',
