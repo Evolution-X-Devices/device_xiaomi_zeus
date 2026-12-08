@@ -12,6 +12,11 @@ $(call inherit-product, device/xiaomi/sm8450-common/common.mk)
 $(call inherit-product, vendor/xiaomi/zeus/zeus-vendor.mk)
 
 # Audio
+# Ultrasound proximity: the AIDL audio HAL has no ultrasound extension,
+# audiohalservice loads this listener from vendor_audio_interfaces.xml
+PRODUCT_PACKAGES += \
+    libultrasoundproximity.xiaomi
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/mixer_paths_waipio_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_taro/mixer_paths_waipio_mtp.xml \
     $(LOCAL_PATH)/audio/resourcemanager_waipio_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_taro/resourcemanager_waipio_mtp.xml \
