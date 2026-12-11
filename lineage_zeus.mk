@@ -7,6 +7,12 @@
 # Inherit from zeus device
 $(call inherit-product, device/xiaomi/zeus/device.mk)
 
+# Evolution X
+TARGET_DISABLE_EPPE := true
+WITH_GMS := true
+TARGET_SCREEN_WIDTH := 1080
+TARGET_SCREEN_HEIGHT := 2400
+
 # Inherit from common lineage configuration
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
