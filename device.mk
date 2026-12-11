@@ -8,6 +8,9 @@
 TARGET_HAS_UDFPS := true
 $(call inherit-product, device/xiaomi/sm8450-common/common.mk)
 
+# HyperOS Leica Camera (before zeus-vendor.mk so its 60x camx config wins)
+$(call inherit-product, vendor/xiaomi/leicacamera-zeus/leicacamera.mk)
+
 # Inherit from the proprietary version
 $(call inherit-product, vendor/xiaomi/zeus/zeus-vendor.mk)
 
