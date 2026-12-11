@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Ahmet033
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Zeus Parts</string>
+    <string name="display_tuning_title">Display resolution</string>
+    <string name="display_tuning_summary">Display resolution</string>
+    <string name="screen_saturation_title">Screen saturation</string>
+    <string name="screen_saturation_summary">100% is the original color</string>
+    <string name="screen_saturation_summary_value">%1$d%% (100%% is the original color)</string>
+    <string name="display_resolution_title">Display resolution</string>
+    <string name="display_resolution_fhd">FHD+ (1080 × 2400)</string>
+    <string name="display_resolution_wqhd">WQHD+ (1440 × 3200)</string>
+    <string name="display_resolution_footer">FHD+ saves battery. Changing the resolution keeps your display size setting.</string>
+</resources>

@@ -11,6 +11,10 @@ $(call inherit-product, device/xiaomi/sm8450-common/common.mk)
 # Inherit from the proprietary version
 $(call inherit-product, vendor/xiaomi/zeus/zeus-vendor.mk)
 
+# Screen saturation and resolution settings
+PRODUCT_PACKAGES += \
+    ZeusParts
+
 # Audio
 # Ultrasound proximity: the AIDL audio HAL has no ultrasound extension,
 # audiohalservice loads this listener from vendor_audio_interfaces.xml
