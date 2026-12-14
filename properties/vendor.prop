@@ -1,3 +1,9 @@
+# Display
+# Let SystemUI draw the screen decorations itself. With the HWC decoration
+# layer the cutout mask could be left at the old size after a resolution
+# change, showing an extra punch hole next to the camera.
+vendor.display.disable_get_screen_decorator_support=1
+
 # Fingerprint
 persist.vendor.fingerprint.module=goodix_fod6
 persist.vendor.fingerprint.type=udfps_optical
