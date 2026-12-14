@@ -6,9 +6,6 @@
 <resources>
     <string name="display_tuning_title">Görüntü çözünürlüğü</string>
     <string name="display_tuning_summary">Görüntü çözünürlüğü</string>
-    <string name="screen_saturation_title">Ekran doygunluğu</string>
-    <string name="screen_saturation_summary">%100 orijinal renktir</string>
-    <string name="screen_saturation_summary_value">%%%1$d (%%100 orijinal renktir)</string>
     <string name="display_resolution_title">Görüntü çözünürlüğü</string>
     <string name="display_resolution_fhd">FHD+ (1080 × 2400)</string>
     <string name="display_resolution_wqhd">WQHD+ (1440 × 3200)</string>

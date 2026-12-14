@@ -6,7 +6,6 @@
 package org.zeus.parts
 
 import android.app.ActivityManager
-import android.content.Context
 import android.graphics.Point
 import android.os.RemoteException
 import android.util.Log
@@ -17,8 +16,6 @@ import kotlin.math.roundToInt
 /** FHD+ / WQHD+ switch on the 1440x3200 panel, done like `wm size` + `wm density`. */
 object DisplayResolution {
     private const val TAG = "ZeusResolution"
-    private const val PREFS = "display_tuning"
-    private const val KEY_DEFAULT_APPLIED = "default_resolution_applied"
     const val FHD_WIDTH = 1080
     const val WQHD_WIDTH = 1440
 
@@ -27,18 +24,6 @@ object DisplayResolution {
     fun isSupported(): Boolean = initialSize()?.x == WQHD_WIDTH
 
     fun currentWidth(): Int? = baseSize()?.x
-
-    /** First boot only: start in FHD+, the user can switch to WQHD+ later. */
-    fun applyDefaultOnce(context: Context) {
-        val prefs = context.createDeviceProtectedStorageContext()
-            .getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-        if (prefs.getBoolean(KEY_DEFAULT_APPLIED, false)) return
-        if (isSupported()) {
-            Log.i(TAG, "First boot, switching to FHD+")
-            apply(FHD_WIDTH)
-        }
-        prefs.edit().putBoolean(KEY_DEFAULT_APPLIED, true).commit()
-    }
 
     fun apply(width: Int) {
         val initial = initialSize() ?: return
